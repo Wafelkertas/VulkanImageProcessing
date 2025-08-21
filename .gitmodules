@@ -1,0 +1,3 @@
+[submodule "app/external/vkbootstrap"]
+	path = app/external/vkbootstrap
+	url = https://github.com/charles-lunarg/vk-bootstrap
